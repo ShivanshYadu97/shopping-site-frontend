@@ -1,0 +1,47 @@
+:host ::ng-deep .mat-mdc-paginator {
+  background: transparent;
+  color: #ffffff;
+  margin-top: 2rem;
+}
+
+:host ::ng-deep .mat-mdc-paginator-container {
+  justify-content: center;
+  gap: 1rem;
+  min-height: 56px;
+}
+
+:host ::ng-deep .mat-mdc-paginator-page-size {
+  display: none;
+}
+
+:host ::ng-deep .mat-mdc-paginator-range-label {
+  margin: 0 12px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: rgba(105, 240, 174, 0.12);
+  border: 1px solid rgba(105, 240, 174, 0.35);
+  color: #69f0ae;
+  font-weight: 600;
+}
+
+:host ::ng-deep .mat-mdc-paginator-navigation-previous,
+:host ::ng-deep .mat-mdc-paginator-navigation-next,
+:host ::ng-deep .mat-mdc-paginator-navigation-first,
+:host ::ng-deep .mat-mdc-paginator-navigation-last {
+  border-radius: 8px;
+  border: 1px solid rgba(105, 240, 174, 0.35);
+  color: #69f0ae;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+:host ::ng-deep .mat-mdc-paginator-navigation-previous:hover,
+:host ::ng-deep .mat-mdc-paginator-navigation-next:hover,
+:host ::ng-deep .mat-mdc-paginator-navigation-first:hover,
+:host ::ng-deep .mat-mdc-paginator-navigation-last:hover {
+  background: #69f0ae;
+  color: #111827;
+}
+
+:host ::ng-deep .mat-mdc-icon-button[disabled] {
+  opacity: 0.35;
+}

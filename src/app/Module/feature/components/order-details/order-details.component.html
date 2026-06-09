@@ -1,0 +1,33 @@
+<div class="text-white py-20 px-5 lg:px-20">
+
+    <div class="py-5">
+
+        <h2 class="text-center py-2">Order Status</h2>
+
+        <app-order-tracker [activeStep]="order?.orderStatus" [steps]="steps" />
+
+    </div>
+
+    <div class="pt-10 space-y-10">
+
+        <div class="box px-10">
+
+            <h1 class="text-lg font-semibold">Shipping Address</h1>
+
+            <app-address-card [address]="order?.shippingAddress" />
+
+        </div>
+
+        <div class="mt-20 space-y-6">
+
+            <div *ngFor="let orderItem of order?.orderItems">
+
+                <app-order-card [orderItem]="orderItem" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

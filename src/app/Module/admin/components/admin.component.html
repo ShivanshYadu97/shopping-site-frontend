@@ -1,0 +1,91 @@
+<!-- <div class="flex items-center min-h-screen">
+
+    <div class="h-full w-[20%] border border-r-gray-500">
+        <p class="py-52">
+            Navigation
+        </p>
+    </div>
+
+    <div class="w-[80]">
+        <router-outlet/>
+    </div>
+
+</div> -->
+
+
+<div>
+  <div class="flex w-full">
+    <section class="border-r sticky top-[9vh] w-[20%] h-[91vh] overflow-y-hidden flex flex-col justify-between">
+      <div class="space-y-5 py-4">
+
+        <div
+          class="flex items-center space-x-4 px-3 py-3 cursor-pointer hover:bg-gray-700 hover:text-white transition-colors"
+          routerLink="/admin"
+          routerLinkActive="bg-[#69f0ae] text-black"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <i class="fas fa-border-all text-2xl"></i>
+          <span class="text-xl">Dashboard</span>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <div
+          class="flex items-center space-x-4 px-3 py-3 cursor-pointer hover:bg-gray-700 hover:text-white transition-colors"
+          routerLink="/admin/products"
+          routerLinkActive="bg-[#69f0ae] text-black"
+        >
+          <i class="fas fa-receipt text-2xl"></i>
+          <span class="text-xl">Products</span>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <div
+          class="flex items-center space-x-4 px-3 py-3 cursor-pointer hover:bg-gray-700 hover:text-white transition-colors"
+          routerLink="/admin/orders"
+          routerLinkActive="bg-[#69f0ae] text-black"
+        >
+          <i class="far fa-clipboard text-2xl"></i>
+          <span class="text-xl">Orders</span>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <div
+          class="flex items-center space-x-4 px-3 py-3 cursor-pointer hover:bg-gray-700 hover:text-white transition-colors"
+          routerLink="/admin/customers"
+          routerLinkActive="bg-[#69f0ae] text-black"
+        >
+          <i class="fas fa-users text-2xl"></i>
+          <span class="text-xl">Customers</span>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <div
+          class="flex items-center space-x-4 px-3 py-3 cursor-pointer hover:bg-gray-700 hover:text-white transition-colors"
+          routerLink="/admin/create-product"
+          routerLinkActive="bg-[#69f0ae] text-black"
+        >
+          <i class="far fa-plus-square text-2xl"></i>
+          <span class="text-xl">Add Product</span>
+        </div>
+      </div>
+
+      <div class="py-4">
+        <mat-divider class="py-2"></mat-divider>
+
+        <div class="flex items-center space-x-4 px-3 py-3 cursor-pointer hover:bg-gray-700 hover:text-white transition-colors">
+          <i class="fas fa-sign-out-alt text-2xl"></i>
+          <span class="text-xl">Logout</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-[80%]">
+      <router-outlet></router-outlet>
+    </section>
+  </div>
+</div>
+

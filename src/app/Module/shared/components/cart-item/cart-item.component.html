@@ -1,0 +1,65 @@
+<div class="p-5 shadow-lg">
+
+    <div class="flex items-center">
+
+        <div class="h-[5rem] w-[5rem] lg:h-[9rem] lg:w-[9rem]">
+
+            <img class="h-full w-full object-cover object-top"
+             [src]="cartItem.product.imageUrl" alt="">
+
+        </div>
+
+        <div class="ml-5 space-y-1">
+
+            <p class="font-semibold">
+                {{cartItem.product.title}}
+            </p>
+
+            <p class="text-gray-500">Size : {{cartItem.size}}, {{cartItem.product.color}}</p>
+            <p class="text-gray-500">Seller : {{cartItem.product.brand}}</p>
+
+            <div class="flex items-center space-x-2 pt-3">
+
+                <p class="line-through text-gray-500">₹{{cartItem.product.price}}</p>
+                <p class="font-semibold text-lg">₹{{cartItem.product.discountedPrice}}</p>
+                <p class="font-semibold text-green-600">{{cartItem.product.discountedPercent}}% off</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div *ngIf="showButton" class="flex items-center lg:space-x-10 justify-between pt-4">
+
+        <div class="flex items-center space-x-2">
+
+            <div class="example-button-container">
+                
+                <button mat-mini-fab color="accent" (click)="updateCartItem(-1)" [disabled]="cartItem.quantity===1">
+                    <mat-icon>remove</mat-icon>
+                </button>
+
+            </div>
+
+            <span class="border border-gray-800 py-1 px-7 rounded-sm">
+                {{cartItem.quantity}}
+            </span>
+
+            <div class="example-button-container">
+                
+                <button mat-mini-fab color="accent" (click)="updateCartItem(1)" [disabled]="false">
+                    <mat-icon>add</mat-icon>
+                </button>
+
+            </div>
+
+        </div>
+
+        <button (click)="removeCartItem()" mat-stroked-button color="accent">
+            Remove
+        </button>
+
+    </div>
+
+</div>
